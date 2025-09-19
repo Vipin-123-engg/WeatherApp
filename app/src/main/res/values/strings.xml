@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">WeatherForecastApp</string>
+    <string name="_3_day_weather_forecast">3-Day Weather Forecast</string>
+    <string name="fore_cast_data_not_available">No forecast data available.\nPlease enter a valid city and try again.</string>
+    <string name="no_data">No Data</string>
+    <string name="enter_city">Enter city</string>
+    <string name="search">Search</string>
+</resources>
